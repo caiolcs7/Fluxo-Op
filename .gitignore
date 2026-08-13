@@ -1,0 +1,17 @@
+node_modules/
+.netlify/
+.pnpm-store/
+dist/
+apps/api/netlify/functions/api.mjs
+coverage/
+.env
+.env.local
+.env.*.local
+*.log
+*.tsbuildinfo
+.DS_Store
+.idea/
+.vscode/
+.tools/
+.temporary-*.pid
+.temporary-*.log
